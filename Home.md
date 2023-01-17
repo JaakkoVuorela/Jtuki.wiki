@@ -59,5 +59,6 @@ Install-ADDSForest `
 
 
 ```
+AD-asennus luo myös DNS-palvelimen siihen lisätään **forwarder**-asetukset luokan DNS-palvelimiin. 
 
 

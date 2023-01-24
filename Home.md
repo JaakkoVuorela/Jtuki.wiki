@@ -68,11 +68,11 @@ Forwarder-palvelimina toimivat Rasekon sisäiset DNS-palvelimet: 10.66.0.2 ja 10
 
 Manuaalisesti rekisteröidyt osoitteet
 
-| Nimi | Ip-osoite |
+| Hostname | Recorddata |
 |---|---| 
 jtad1 | 192.168.192.10
 JTAD2 | 192.168.192.20
-linuxtesti | 192.168.192.50
-postgresql | 192.168.192.60
+linuxtesti | 192.168.192.60
+postgresql | 192.168.192.50
 
 

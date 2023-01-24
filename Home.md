@@ -66,6 +66,13 @@ AD-asennus luo myös DNS-palvelimen siihen lisätään **forwarder**-asetukset l
 
 Forwarder-palvelimina toimivat Rasekon sisäiset DNS-palvelimet: 10.66.0.2 ja 10.66.0.3
 
+Manuaalisesti rekisteröidyt osoitteet
 
+| Nimi | Ip-osoite |
+|---|---| 
+jtad1 | 192.168.192.10
+JTAD2 | 192.168.192.20
+linuxtesti | 192.168.192.50
+postgresql | 192.168.192.60
 
 
